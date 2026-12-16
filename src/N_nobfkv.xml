@@ -28123,8 +28123,8 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fkv">
-            <t pos="N">interessi</t>
             <t pos="N">intressi</t>
+            <t pos="N">interessi</t>
             <t pos="N">kiinostus</t>
          </tg>
       </mg>
@@ -116292,6 +116292,16 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">puhheenaihet</t>
+         </tg>
+      </mg>
+   </e>
+   <e src="anb">
+      <lg>
+         <l pos="N">norskfinne</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fkv">
+            <t pos="N">norjansuomalainen</t>
          </tg>
       </mg>
    </e>

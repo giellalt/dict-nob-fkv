@@ -8861,12 +8861,24 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
+   <e src="ki">
+      <lg>
+         <l pos="A">norskfinsk</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fkv">
+         <re>når man refererer til den nasjonale minoriteten</re>
+            <t pos="A">norjansuomalainen</t>
+         </tg>
+      </mg>
+   </e>
    <e src="ai">
       <lg>
          <l pos="A">norsk-finsk</l>
       </lg>
       <mg>
          <tg xml:lang="fkv">
+         <re>felles for Norge og Finland</re>
             <t pos="A">norjalais-suomalainen</t>
          </tg>
       </mg>
@@ -19745,7 +19757,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fkv">
-            <t pos="A">kontrolleerattu</t>
+            <t pos="A">kontroleerattu</t>
          </tg>
       </mg>
    </e>
