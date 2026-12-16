@@ -100402,6 +100402,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fkv">
+            <t pos="N">kuurto-oorninki</t>
             <t pos="N">lisärahaoorninki</t>
             <t pos="N">määrärahaoorninki</t>
          </tg>
@@ -111242,9 +111243,15 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fkv">
-            <t pos="N">toimimääräraha</t>
+            <t pos="N">toimikuurto</t>
+            <t pos="N">toimituki</t>
          </tg>
       </mg>
+<!--      <mg>
+         <tg xml:lang="fkv">
+            <t pos="N">toimimääräraha</t>
+         </tg>
+      </mg> -->
    </e>
    <e src="ki">
       <lg>
@@ -111667,6 +111674,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fkv">
+            <t pos="N">toimikuurto</t>
             <t pos="N">toimituki</t>
          </tg>
       </mg>
@@ -116302,6 +116310,49 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">norjansuomalainen</t>
+         </tg>
+      </mg>
+   </e>
+   <e src="ki">
+      <lg>
+         <l pos="N">oppfølging</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fkv">
+         <re>om videre arbeid av f.eks. et vedtak</re>
+            <t pos="N">juovatus</t>
+            <t pos="N">kuoraaminen</t>
+         </tg>
+      </mg>
+   </e>
+   <e src="ki">
+      <lg>
+         <l pos="N">handlingsplan</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fkv">
+            <t pos="N">toimiplaana</t>
+         </tg>
+      </mg>
+   </e>
+   <e src="ki">
+      <lg>
+         <l pos="N">driftsmidler</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fkv">
+            <t pos="N">triivauskuurto</t>
+         </tg>
+      </mg>
+   </e>
+   <e src="ki">
+      <lg>
+         <l pos="N">driftstilskuddsordning</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fkv">
+            <t pos="N">toimikuurto-oorninki</t>
+            <t pos="N">toimitukioorninki</t>
          </tg>
       </mg>
    </e>
