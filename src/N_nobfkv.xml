@@ -48382,16 +48382,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fkv">
+         <re>tap av noe, miste</re>
             <t pos="N" stem="menetykse">menetys</t>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fkv">
+         <re>nederlag, det å tape</re>
             <t pos="N">tappio</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fkv">
             <t pos="N">tappo</t>
          </tg>
       </mg>
@@ -56439,13 +56437,22 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e src="ai;ta">
+   <e src="ai;ta;anb">
       <lg>
          <l pos="N">pisk</l>
       </lg>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">piiska</t>
+            <t pos="N">ruoska</t>
+            <xg>
+               <x>De følte de arbeidet under pisken.</x>
+               <xt>Heistä tuntui ette het työtelthiin ruoskan alla.</xt>
+            </xg>
+            <xg>
+               <x>Laget fikk smake pisken etter tapet.</x>
+               <xt>Laaki sai maistaat ruoskaa tappion jälkhiin.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
