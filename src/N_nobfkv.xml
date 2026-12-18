@@ -56121,13 +56121,14 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e src="ai">
+   <e src="ai;anb">
       <lg>
          <l pos="N">ryllik</l>
       </lg>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">pietarinkukka</t>
+            <t pos="N">rullikka</t>
          </tg>
       </mg>
    </e>
@@ -116361,6 +116362,16 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fkv">
             <t pos="N">toimikuurto-oorninki</t>
             <t pos="N">toimitukioorninki</t>
+         </tg>
+      </mg>
+   </e>
+   <e src="anb">
+      <lg>
+         <l pos="N">røysert</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fkv">
+            <t pos="N">röisärti</t>
          </tg>
       </mg>
    </e>
