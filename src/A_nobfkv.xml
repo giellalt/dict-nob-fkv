@@ -9022,12 +9022,20 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e src="ai;ta">
+   <e src="anb;ai;ta">
       <lg>
          <l pos="A">hendig</l>
       </lg>
       <mg>
          <tg xml:lang="fkv">
+         <re>nevenyttig</re>
+            <t pos="A">käsiseppä</t>
+            <t t_type="Phrase">seppä käsistä</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fkv">
+         <re>praktisk</re>
             <t pos="A">näpperä</t>
             <t pos="A">näppärä</t>
             <t pos="A">näpsä</t>
@@ -18933,18 +18941,6 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fkv">
-            <t pos="A">käsiseppä</t>
-            <t t_type="Phrase">seppä käsistä</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="anb;ki">
-      <lg>
-         <l pos="A">hendig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fkv">
-         <re>nevenyttig</re>
             <t pos="A">käsiseppä</t>
             <t t_type="Phrase">seppä käsistä</t>
          </tg>
