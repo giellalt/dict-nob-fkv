@@ -46488,13 +46488,30 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e src="ai;ta">
+   <e src="ai;ta;anb">
       <lg>
          <l pos="N">varme</l>
       </lg>
       <mg>
          <tg xml:lang="fkv">
-            <t pos="N" stem="lämmö;lämppö">lämpö</t>
+            <t pos="N">lämpö</t>
+            <xg>
+               <x>Varmen fra sola føltes godt.</x>
+               <xt>Auringon lämpö tuntui hyvältä.</xt>
+            </xg>
+            <xg>
+               <x>Hun har en varme i seg.</x>
+               <xt>Hänessä oon lämppöö.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fkv">
+            <t pos="N">lämmin</t>
+            <xg>
+               <x>Huset holder lenge på varmen.</x>
+               <xt>Huonet pittää lämpimän pitkän aijan.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
