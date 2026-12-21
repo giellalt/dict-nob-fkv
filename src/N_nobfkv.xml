@@ -46522,6 +46522,14 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">läpimitta</t>
+            <xg>
+               <x>Diameteren på hjulet er 1,5 meter.</x>
+               <xt>Ratthaan läpimitta oon 1,5 meetterii.</xt>
+            </xg>
+            <xg>
+               <x>Sirkelen har en diameter på 10 centimeter.</x>
+               <xt>Ymmyrä oon 10 senttii läpimitalta.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -65250,12 +65258,8 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fkv">
-            <t pos="N" stem="senti">sentti</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fkv">
             <t pos="N">senttimeetteri</t>
+            <t pos="N" stem="senti">sentti</t>
          </tg>
       </mg>
    </e>
