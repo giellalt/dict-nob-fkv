@@ -21447,11 +21447,27 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fkv">
             <t pos="V">pyöriit</t>
+             <xg>
+               <x>Steinene rullet i nedbakken.</x>
+               <xt>Kivet pyörithiin alaluokkaa.</xt>
+            </xg>
+              <xg>
+               <x>Vi fikk nå arbeidet til å rulle og gå.</x>
+               <xt>Met saima nyt työt pyörimhään.</xt>
+            </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fkv">
             <t pos="V" stem="rullaa;rullan">rullata</t>
+              <xg>
+               <x>Ballen ruller ned trappen.</x>
+               <xt>Pallo rullaa alas trappuu.</xt>
+            </xg>
+               <xg>
+               <x>Han lot bilen rulle i nedoverbakken.</x>
+               <xt>Hän antoi biilin rullata alasluokkaa.</xt>
+            </xg>
          </tg>
       </mg>
       <mg>
@@ -21468,6 +21484,19 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fkv">
             <t pos="V" stem="vieritä">vierittäät</t>
+               <xg>
+               <x>Hun rullet ballen rundt fotballbanen.</x>
+               <xt>Hän vieritti palloo ympäri jalkopallopaanaa.</xt>
+            </xg>
+         </tg>
+      </mg>
+            <mg>
+         <tg xml:lang="fkv">
+            <t pos="V" stem="pyöritä">pyörittäät</t>
+               <xg>
+               <x>De rullet steinene ned.</x>
+               <xt>Het pyöritethiin kivet alas.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
