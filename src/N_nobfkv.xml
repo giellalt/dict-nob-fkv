@@ -5502,17 +5502,13 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e src="ks;kl">
+   <e src="ai;ks;kl">
       <lg>
          <l pos="N">teskje</l>
       </lg>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">teelusikka</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fkv">
             <t pos="N">pikkulusikka</t>
          </tg>
       </mg>
@@ -46222,6 +46218,16 @@ For the full license text, see the link above.</lic>
    </e>
    <e src="ai;ta">
       <lg>
+         <l pos="N">skei</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fkv">
+            <t pos="N" stem="lusika">lusikka</t>
+         </tg>
+      </mg>
+   </e>
+   <e src="ai;ta">
+      <lg>
          <l pos="N">sopelime</l>
       </lg>
       <mg>
@@ -62951,16 +62957,18 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">ruokalusikka</t>
+            <t pos="N">syömälusikka</t>
          </tg>
       </mg>
    </e>
    <e src="ai">
       <lg>
-         <l pos="N">spiseskjed</l>
+         <l pos="N">spiseskje</l>
       </lg>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">ruokalusikka</t>
+            <t pos="N">syömälusikka</t>
          </tg>
       </mg>
    </e>
@@ -69038,13 +69046,14 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e src="ai">
+   <e src="ai;ks;kl">
       <lg>
          <l pos="N">teskei</l>
       </lg>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">teelusikka</t>
+            <t pos="N">pikkulusikka</t>
          </tg>
       </mg>
    </e>
@@ -82649,21 +82658,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fkv">
             <t pos="N">spesiaaliputiikki</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="ki;es">
-      <lg>
-         <l pos="N">spiseskje</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fkv">
-            <t pos="N">ruokalusikka</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fkv">
-            <t pos="N">syömälusikka</t>
          </tg>
       </mg>
    </e>
