@@ -2946,17 +2946,17 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fkv">
-            <t pos="V" stem="hauđo;hauto">hauttoot</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fkv">
-            <t pos="V" stem="lämmittele;lämmitel">lämmitellä</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fkv">
             <t pos="V" stem="lämmitä">lämmittäät</t>
+            <t pos="V" stem="lämmittele;lämmitel">lämmitellä</t>
+            <xg>
+               <x>Jeg varmer opp maten.</x>
+               <xt>Mie lämmitän ruvan.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fkv">
+            <t pos="V" stem="hauđo;hauto">hauttoot</t>
          </tg>
       </mg>
    </e>
